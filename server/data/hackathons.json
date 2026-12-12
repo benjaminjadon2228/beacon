@@ -1,0 +1,576 @@
+[
+  {
+    "url": "https://www.instagram.com/p/DTPizAqE155?hl=en",
+    "isHackathon": true,
+    "title": "HWUM SOLID on Instagram: \"🚀 Hackathon 2026 — Registration Now Open! 🤖✨ Calling all innovators, problem-solvers, and tech enthu…\"",
+    "description": "# HWUM SOLID on Instagram: \"🚀 Hackathon 2026 — Registration Now Open! 🤖✨ Calling all innovators, problem-solvers, and tech enthu…\"\n\n🚀 Hackathon 2026 — Registration Now Open! 🤖✨\n\nCalling all innovators, problem-solvers, and tech enthusiasts!\n\nHackathon 2026 is officially open for registration, and we can’t wait to see what you’ll build💡\n📅 Registration Period:\n🗓️ 5 January – 21 January 2026\n\n👥 Who can join?\n✅ Open to all undergraduate students\n✅ From public & private universities across Malaysia\n✅ Any academic background is welcome\n\n👨‍👩‍👧‍👦 Team Formation:\n • Minimum 1 member\n • Maximum 4 members\n\nWhether you’re here to explore AI, challenge yourself, or turn ideas into impact — this is your moment ✨ [...] Form your team, register early, and get ready to innovate!\n📌 Stay tuned for more updates & competition details.\nLet the journey begin 🚀🔥\n\n#Hackathon2026 #SOLIDHWUM #StudentInnovation #TechCommunity #DataScience\n\n[Image: Photo by HWUM SOLID on January 08, 2026.]\n\n[Image: Photo by HWUM SOLID on January 08, 2026.]\n\n[Image: Photo by HWUM SOLID on January 08, 2026.]\n\n[Image: Photo by HWUM SOLID on January 08, 2026.]\n- Author: @solidhwum (HWUM SOLID)\n- Posted: 2026-01-08T08:23:51+00:00\n- Type: carousel_container\n- Hashtags: #hackathon2026 #solidhwum #studentinnovation #techcommunity #datascience\n- Likes: 11\n- Comments: 0\n- Slides: 3",
+    "org": "instagram.com",
+    "date": "Upcoming",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Hackathon"
+    ],
+    "difficulty": "Beginner",
+    "id": "tavily-aHR0cHM6Ly93d3cu",
+    "source": "tavily",
+    "addedAt": "2026-12-12T11:11:48.346Z"
+  },
+  {
+    "url": "https://apify.com/kineticforge/hackathon-radar",
+    "isHackathon": true,
+    "title": "Hackathon Radar: Devpost, Devfolio & MLH in One Feed · Apify",
+    "description": "# Hackathon Radar: Devpost, Devfolio & MLH in One Feed\n## Hackathon Radar: Devpost, Unstop, Devfolio & MLH in One Feed\n### What you get\n| Field | Example |\n|---|---|\n| `source` | `devpost`, `unstop`, `devfolio`, `mlh` |\n| `title` | PayPal AI Hackathon |\n| `url` |  |\n| `prizeUsd` | 67500 |\n| `prizeText` | $67,500 |\n| `startsAt` / `endsAt` | 2026-10-01 / 2026-11-12 |\n| `registrationEndsAt` | 2026-11-30T10:29:00+05:30 (Unstop, Devfolio) |\n| `online` | true |\n| `location`, `city`, `country` | Online · Surat, India |\n| `themes` | \\[\"Machine Learning/AI\", \"Fintech\"] |\n| `participants` | 4066 |\n| `prizeCategories`, `teamSize`, `tagline` | Devfolio extras | [...] \n\n### Who uses it\n- Developers and students who want the biggest open prize pools without checking three sites.\n- Communities, newsletters and Discord bots that post a weekly hackathon roundup.\n- Dev-tool companies and sponsors tracking which hackathons their competitors sponsor and how many people join.\n- AI agents through the Apify MCP server: \"find online AI hackathons over $10k closing this month\". [...] \n\n### Examples\n```\n{ \"keywords\": [\"AI\"], \"onlineOnly\": true, \"minPrizeUsd\": 10000 }\n```",
+    "org": "apify.com",
+    "date": "Upcoming",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Hackathon"
+    ],
+    "difficulty": "Beginner",
+    "id": "tavily-aHR0cHM6Ly9hcGlm",
+    "source": "tavily",
+    "addedAt": "2026-12-12T11:11:48.346Z"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/usaii_usaii-global-ai-hackathon-2026-activity-7438579880595804160-7_BF",
+    "isHackathon": true,
+    "title": "USAII® Global AI Hackathon 2026 - LinkedIn",
+    "description": "This fully virtual event (June 14–21, 2026) gives students the chance to compete on a global stage. Win from US $15,000+ prize pool, gain AI",
+    "org": "linkedin.com",
+    "date": "Upcoming",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Hackathon"
+    ],
+    "difficulty": "Beginner",
+    "id": "tavily-aHR0cHM6Ly93d3cu",
+    "source": "tavily",
+    "addedAt": "2026-12-12T11:11:48.346Z"
+  },
+  {
+    "id": "devpost-32239",
+    "title": "SpyHack",
+    "org": "Manchester Intelligence Society",
+    "source": "devpost",
+    "url": "https://spyhack-mis.devpost.com/",
+    "date": "Dec 12, 2026",
+    "mode": "Hybrid",
+    "place": "Nancy Rothwell Building",
+    "tags": [
+      "Beginner Friendly",
+      "Cybersecurity"
+    ],
+    "addedAt": "2026-12-12T07:57:15.920Z",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "devpost-32378",
+    "title": "Global AI and Robotics Hackathon 2026",
+    "org": "IEEE RAS Studendent Branch at COMSAT ATD",
+    "source": "devpost",
+    "url": "https://aimlhacktathon2026.devpost.com/",
+    "date": "Dec 12 - 13, 2026",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Machine Learning/AI",
+      "Robotic Process Automation",
+      "Beginner Friendly"
+    ],
+    "addedAt": "2026-12-12T07:57:15.920Z",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "tavily-aHR0cHM6Ly93d3cu",
+    "source": "tavily",
+    "url": "https://www.instagram.com/popular/hackathon-registration",
+    "title": "hackathon registration",
+    "org": "instagram.com",
+    "addedAt": "2026-12-11T21:46:34.177Z",
+    "isHackathon": true,
+    "description": "# hackathon registration\n## Posts\n### @hackfest.dev\nRegistrations for Hackfest’26 are NOW OPEN!\nGet ready for 36 hours of building, innovating, and turning ideas into reality.\n\n🗓 17th–19th April 2026\n📍 NMAMIT, Nitte, Udupi\n\nWhether you’re a builder, designer, or problem-solver — this is your stage.\nForm your team, bring your ideas, and compete with the best.\n\nVisit : hackfest.dev\n🎟 Register now and secure your spot!\n\nVC : @pratik.hebbar @yash_bellare @_thushara_b_\nGears by @samvaada_nmamit\n- Plays: 322825\n### @opencompany.cloud\n\nwe are hosting a hackathon.\n\ncomment: “hackathon” to get all the details and a link to apply.\n\nHope to see you on the 11th of April in the house if AI here in San Francisco.\n\n#hackathon #hackathon2026 #sanfransisco #sf #sfhackathon [...] \n### @adl.medtechhackathon\n🚨 Registrations are NOW OPEN! 🚨\n\nHave an idea that could improve healthcare? Or just want to challenge yourself and meet amazing people?\n\nJoin the MedTech Hackathon 2026, a 4-day innovation challenge where students from all backgrounds come together to solve real-world healthcare problems.\n\n✨ No coding required\n🏆 $1,000+ Prize Pool\n🍕 Free food\n🎁 Goodies & networking opportunities\n\nWhether you’re studying health, engineering, business, design, computer science, or anything in between, there’s a place for you!\n\n🔗 Register now through the link in our bio!\n\n🎥 Special thanks to @_joebyjo_ for helping us shoot this reel, absolute legend! 🙌\n\n#adelaide #Innovation #Healthcare #AdelaideUniversity #Hackathon [...] \n### @ecell_iiith\n₹8L+ in prizes. One of Hyderabad’s biggest student-run hackathons.\n\nGot an idea? Build it. Break it. Ship it.\n\nMegathon 2026 is here, bringing together students from across the country for 24 hours of building, creating, and competing.\n\nGather your team, bring your wildest ideas, and get ready to build something that matters.\n\nRegistrations are OPEN.\nYour next big idea could be worth more than you think.\n\n#hackathon #hyderabad #iiit #ecell #studentrun\n- Plays: 9465\n- Hashtags: #hackathon #hyderabad #iiit #ecell #studentrun\n### @auss.adl\n\nTHIS SATURDAY HACKATHON 2026 BEGINS🔥🔥\nLOCK IN FOR THIS YEARS PRIZES‼️\n\n📍Where: Barr Smith South Level 2\n🗓️When: August 22nd -> 23rd\n🎟️Registrations: $30 LINK IN BIO🔥🔥\n- Plays: 7965",
+    "date": "Upcoming",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Hackathon"
+    ],
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "tavily-aHR0cHM6Ly93d3cu",
+    "source": "tavily",
+    "url": "https://www.instagram.com/p/DgmMWFyJrXq",
+    "title": "dhayanithi_manikandan on Instagram: \"🚀 CONTEXTCON HACKATHON 2026 — REGISTRATION OPEN! What if AI agents could remember, learn and share k…\"",
+    "org": "instagram.com",
+    "addedAt": "2026-12-11T21:46:34.177Z",
+    "isHackathon": true,
+    "description": "# dhayanithi_manikandan on Instagram: \"🚀 CONTEXTCON HACKATHON 2026 — REGISTRATION OPEN! What if AI agents could remember, learn and share k…\"\n\n🚀 CONTEXTCON HACKATHON 2026 — REGISTRATION OPEN!\n\nWhat if AI agents could remember, learn and share knowledge instead of starting from zero every session?\n\nIntroducing the Meko ContextCon Hackathon, a worldwide virtual hackathon for developers building the next generation of agentic applications.\n\n🏆 TOTAL PRIZE POOL: $10,000\n\n💰 Grand Prize: $4,000\n🥈 Runner-up: $2,500\n🥉 Second Runner-up: $1,500\n⭐ Best Use of Shared Memory: $1,000\n❤️ People's Choice: $1,000\n\n🔥 8 HACKATHON THEMES [...] \n1. Coding Agents & ADLC\n2. Agentic Support\n3. Agentic Fraud Detection\n4. Agentic Marketing\n5. Financial Planning\n6. Medical Record Management\n7. Best Auditability\n8. Token Efficiency\n💻 What you need to know\n- 🌍 Worldwide virtual hackathon\n- 🆓 Free to enter\n- 👥 Teams of 1–4\n- ⚙️ Build using Meko + YugabyteDB\n- 🔗 One MCP endpoint\n- 🤖 Compatible with Claude, Cursor and Codex\n📅 Important dates\n- Registration & build start: November 7, 2026\n- Submission deadline: January 17, 2027\n- Judging: January 18–24, 2027\n- Winners announced: February 2027\n🎯 What to submit\n- Demo video (under 5 minutes)\n- GitHub repository\n- Optional technical documentation [...] \n💡 Build intelligent agents with collective memory, shared knowledge and transparent decision traces.\n\n🔗 Register now through HackerEarth and start building!\n\n#ContextCon #Meko #Hackathon2026 #AI #AgenticAI ArtificialIntelligence YugabyteDB HackerEarth Developers OpenSource CodingChallenge AIBuilders\n\n[Image: Photo by dhayanithi_manikandan on December 05, 2026. May be an image of text.]\n- Author: @dhaya_codes (dhayanithi_manikandan)\n- Posted: 2026-12-06T06:18:22+00:00\n- Type: feed\n- Location: Chennai,Tamilnadu\n- Hashtags: #contextcon #meko #hackathon2026 #ai #agenticai\n- Likes: 3\n- Comments: 0",
+    "date": "Upcoming",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Hackathon"
+    ],
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "tavily-aHR0cHM6Ly9jeWJl",
+    "source": "tavily",
+    "url": "https://cyberhackathon.bihar.gov.in/faq",
+    "title": "FAQ | Cyber Hackathon 2026",
+    "org": "cyberhackathon.bihar.gov.in",
+    "addedAt": "2026-12-11T21:46:34.177Z",
+    "isHackathon": true,
+    "description": "Skip to content\n\nCYBER HACKATHON2026\n\nLog inRegister\n\nFREQUENTLY ASKED\n\n# Every question, one place.\n\nFind answers to the questions asked most often about Cyber Hackathon 2026.\n\nBEFORE YOU COMMIT\n\n## Good questions. Straight answers.\n\nStill need a hand? The organising team can help.\n\nContact the organisers\n\n01Who can participate in the Hackathon?\n\nParticipation is open to students currently enrolled in a recognized college or university in India. Every registered team member must upload a valid college/university ID for eligibility verification. Submitting an ID for only the Team Leader is not sufficient.\n\n02Is participation in the Hackathon free? [...] \n\nYes. Participation in Cyber Hackathon 2026 is completely free of charge. There are no registration or entry fees. You only need your own computer, webcam, microphone, and a reliable internet connection.\n\n03How many members can a team have, and how do we register?\n\nEach team must consist of 3-4 members, including one designated Team Leader. To register, teams must create an account on the portal and verify their email addresses, choose a unique team name, and ensure that every member’s profile is completed, upload their College ID, and provide their GitHub handle. Teams are also encouraged to include at least one female member.\n\n04Can I join more than one team? [...] \n\nNo. Each participant may only join one team, and each team may only select one problem statement. Make sure to agree on your teammates and problem statement before confirming your selection on the portal.\n\n05When does registration open and close?\n\nRegistration opens on 12 October 2026 and closes on 26 October 2026. Please complete registration and project submission before the deadline, as late entries will not be accepted.\n\n06When can we start working on our solution?\n\nYou can begin developing your solution during the hackathon submission window, from 12 October to 26 October 2026, after selecting an official problem statement from the portal.\n\n07Are there restrictions on the technology stack we can use?",
+    "date": "Upcoming",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Hackathon"
+    ],
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "tavily-aHR0cHM6Ly93d3cu",
+    "source": "tavily",
+    "url": "https://www.startupgrantsindia.com/competitions/seed-hackathon-2026",
+    "title": "Seed Hackathon 2026: Results & Updates",
+    "org": "startupgrantsindia.com",
+    "addedAt": "2026-12-11T21:46:34.177Z",
+    "isHackathon": true,
+    "description": "# Seed Hackathon 2026\nFormat & Timeline The event is fully virtual. Registrations and abstract submissions open on 15 October 2026. The abstract submission deadline is 13 November 2026; abstracts are capped at 1,000 words and must cover the problem, the proposed solution, and the intended impact. Shortlists are announced on 19 November, followed by a prototype build phase from 20 November to 2 December and expert mentorship sessions from 3 to 7 December. The grand finale takes place on 9 December 2026. [...] About the Organiser SEED Global Education Services Private Limited runs the hackathon in partnership with Boston University and GW Engineering, positioning the event as a bridge between technical talent and international university pathways.\n\nHow to Apply Register on the Unstop listing, explore the three challenges, and submit an abstract of up to 1,000 words by 13 November 2026.\n\nOpen to final/pre-final year BE/BTech/BSc/BCA students, first/second year ME/MTech/MSc/MCA students, and working professionals in technical roles. Teams of 2–3 members.\n\n1st\n\n₹50,000 per team + scholarships, fee waivers, hampers, certificates\n\n2nd\n\n₹35,000 per team + scholarships, fee waivers, hampers, certificates\n\n3rd\n\n₹15,000 per team + scholarships, fee waivers, hampers, certificates",
+    "date": "Upcoming",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Hackathon"
+    ],
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "tavily-aHR0cHM6Ly90ZW5z",
+    "source": "tavily",
+    "url": "https://tensorhack.com/guides/devfolio-vs-unstop-vs-devpost-vs-mlh",
+    "title": "Devfolio vs Unstop vs Devpost vs MLH · TensorHack",
+    "org": "tensorhack.com",
+    "addedAt": "2026-12-11T21:46:34.177Z",
+    "isHackathon": true,
+    "description": "# short answer\nUnstop is where many Indian college fests and corporate competitions run, usually with screening rounds before a final. Devfolio hosts application-reviewed hackathons, mostly in person, built by the team behind ETHIndia. Devpost is the global submission layer for online, company-run challenges. MLH is not a listing site at all: it certifies student hackathons, which then take registrations and submissions on other platforms.\n\nhackathons in India\n\n### on this page\n\n## Four platforms, four different jobs\n\nThese four get compared as rivals, but they sit at different layers. Unstop and Devfolio are where you register and often submit. Devpost is mostly where you submit and get judged. MLH is a league that certifies student events and sends prizes and staff to them. [...] \n# Which one to use\n- Use Unstop if you are an Indian student who wants many attempts: college fest hackathons, company case and coding competitions, and multi-round formats that end in an offline final.\n- Use Devfolio for application-reviewed, in-person hackathons in India and for web3 events. Keep your profile and GitHub filled in, because that is what organizers read.\n- Use Devpost for online, sponsor-run challenges you can enter from anywhere, usually over several weeks.\n- Use MLH's schedule if you are a student near a member event, in North America, Europe or one of the Indian cities on its list, and want a free weekend format with no eliminations. [...] \n# FAQ\n## Is Devfolio better than Unstop for hackathons?\nThey suit different events. Devfolio is built for application-reviewed hackathons, mostly in person, with a refundable stake on some events. Unstop is built for multi-round competitions with quizzes, coding tests and shortlists, which is how many Indian college and corporate events run.\n\n### Do I need a team to apply on Devfolio?\n\nNo. You can apply and be accepted individually, but offline and application-review hackathons need a team before you can submit. A one-person team only works if the event's minimum team size is 1.\n\n### Can I register for hackathons on MLH?\n\nNot directly. MLH lists its member events on the season schedule, but you register on each event's own site, often with a MyMLH login.",
+    "date": "Upcoming",
+    "mode": "Offline",
+    "place": "",
+    "tags": [
+      "Hackathon"
+    ],
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "tavily-aHR0cHM6Ly93d3cu",
+    "source": "tavily",
+    "url": "https://www.instagram.com/popular/devfolio-hackathons",
+    "title": "devfolio hackathons",
+    "org": "instagram.com",
+    "addedAt": "2026-12-11T21:46:34.177Z",
+    "isHackathon": true,
+    "description": "# devfolio hackathons\nDevfolio operates as a platform for developers to discover and host hackathons, with a community of over 1M builders built organically since 2018 ¹. The site lists both current and past events through devfolio.co/hackathons, and creators on Instagram recommend it for students looking for free opportunities to apply individually or in teams ². Recent posts highlight a hands-on AI agent hackathon in Bengaluru scheduled for 10th October with a MacBook Neo as prize ¹.\\n\\nThe platform tracks events across categories like AI, Ethereum, and pre-placement challenges. Scrapers and trackers that aggregate hackathon data include Devfolio alongside Unstop, Devpost, MLH, and HackerEarth as the five major public listing sources ³. [...] \n## Posts\n### @itsmuhahmed\n🚨 AI builders — don’t scroll.\n\n4 online AI hackathons you can enter right from your laptop with $280K+ in prizes up for grabs. 👀💰\n\n🔥 Amazon Developer Hackathon — Deadline: Oct 23\n💰 $138K in cash prizes\n🔗 \n\n🤖 AWS Agentic AI Hackathon — Deadline: Oct 28\n💰 $40K in cash prizes\n🔗 \n\n⚡ Nebius × NVIDIA Global AI Hackathon — Deadline: Oct 30\n💰 $50K in cash prizes\n🔗 \n\n💳 PayPal AI Hackathon — Deadline: Nov 12\n💰 $60K+ in prizes\n🔗 \n\nNo matter where you are, you can build, submit, and compete online. 🌎💻\n\nWhich one are you entering? 👇\n\n@Amazon @AWSDevelopers @NVIDIA @Nebius @PayPal\n\n#ai #aihackathon #machinelearning #building\n- Plays: 3247\n- Hashtags: #ai #aihackathon #machinelearning #building [...] \n### @ugc.pooja.babusingh\nComment Link for hackathon details \nFollow @ugc.pooja.babusingh \n$50,000 in cash prizes for building one real AI project. The Nebius x NVIDIA\nGlobal AI Hackathon is open worldwide (India included) and closes Oct 30.\nDeadline: Oct 30, 2026, 10 AM PT (10:30 PM IST). Fully online on Devpost,\nfree, 18+, solo or in a team.\nPrizes: $20K grand prize, $10K second, $6K third, plus an NVIDIA Jetson Orin\nNano for each of the 4 track winners.\nPick a track: coding agents, apps and agents, personal AI, or physical AI\n(robots, cameras, IoT).\nThe one rule: build on Nebius Token Factory or Nebius AI Cloud and use at\nleast one NVIDIA open model like Nemotron.\nSubmit a working demo, a 3-minute video and a public GitHub repo. Win or not,\nthat’s a real portfolio project.",
+    "date": "Upcoming",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Hackathon"
+    ],
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "tavily-aHR0cHM6Ly90ZWNo",
+    "source": "tavily",
+    "url": "https://techsnap.in/events/ai-product-buildathon-93778362",
+    "title": "AI Product Buildathon, Online | Techsnap",
+    "org": "techsnap.in",
+    "addedAt": "2026-12-11T21:46:34.177Z",
+    "isHackathon": true,
+    "description": "# AI Product Buildathon\nRegister on the organiser's siteSign in to save this event and get reminders\n\nListed on Techsnap on 9 Nov 2026. Source:organiser's event page. Always confirm dates and eligibility there.\n\n## About AI Product Buildathon\n\nAI Product Buildathon is a hackathon organised by Product Space, listed on Unstop. Applications close on 14 Nov 2026.\n\nPrizes and details: Total cash prizes: ₹150,000\n\n## Topics\n\nHackathonsAI & Machine Learning EventsFree Tech EventsOnline Tech Events\n\n## AI Product Buildathon: frequently asked questions\n\nWhen is AI Product Buildathon?\n\nThe organiser has not published the event dates here. Applications close on 14 Nov 2026. Check the organiser's page for the schedule.\n\nWho can take part in AI Product Buildathon?",
+    "date": "Upcoming",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Hackathon"
+    ],
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "tavily-aHR0cHM6Ly9qYW1h",
+    "source": "tavily",
+    "url": "https://jamao.in/hackathons",
+    "title": "Hackathons in India — open for registration · Jamao",
+    "org": "jamao.in",
+    "addedAt": "2026-12-11T21:46:34.177Z",
+    "isHackathon": true,
+    "description": "Jamao\n\nHost an eventSign in\n\nAll of India · online and on campus\n\n# 247 hackathons in India\n\nSorted by how long you have left to apply. 216open now, 87closing this week, biggest published pool $74,248.\n\nAI & ML79Web3 & blockchain8Fintech32Health tech98Climate & sustainability33Open source11\n\nAny deadlineClosing this weekClosing this month\n\nOnline + in personOnlineIn personOpen to students\n\nAny prize poolUnder ₹50K₹50K – ₹2L₹2L – ₹10L₹10L and up\n\nAny themeAI & MLWeb3 & blockchainFintechHealth techClimate & sustainabilityOpen source\n\n## 247 hackathons\n\n216 still open for registration · deadline first, then start date · all times IST\n\n1 day left to apply\n\nvia Unstop\n\n### Build Fast with AI: AI Build Challenge 2026\n\nWhere\n:   Online\n\nTeam size\n:   1–3 per team\n\nWed, 30 SepApply by 26 Sep [...] \n### Hardware Session – Circuit Optimization Challenge\nTeam size\n:   1 per team\n\nSun, 4 OctApply by 4 Oct\n\n9 days left to apply\n\nvia Unstop\n\n### ReConCTF'26\n\nWhere\n:   Online\n\nTeam size\n:   3–4 per team\n\nMon, 5 OctApply by 5 Oct\n\n9 days left to apply\n\n₹70,000\n\nvia Unstop\n\n### Fusion 2026\n\nWhere\n:   Pune\n\nTeam size\n:   2–4 per team\n\nSat, 10 OctApply by 5 Oct\n\n9 days left to apply\n\nvia Unstop\n\n### Ride Hack-26\n\nWhere\n:   Noida\n\nTeam size\n:   2–5 per team\n\nSun, 1 NovApply by 5 Oct\n\n9 days left to apply\n\nvia HackerEarth\n\n### VibeCode Arena: AI Innovation Arena\n\nWhere\n:   Online\n\nTeam size\n:   Team size not published\n\nThu, 24 SepApply by 5 Oct\n\n10 days left to apply\n\n₹60,000\n\nvia Unstop\n\n### Mozilla CHRIST Human Scale AI Buildathon 2026\n\nWhere\n:   Bangalore\n\nTeam size\n:   3–5 per team\n\nMon, 5 OctApply by 5 Oct\n\n10 days left to apply\n\nvia Devfolio [...] \n\n### sudo Hacktober\n\nWhere\n:   SRM University AP\n\nTeam size\n:   1 per team\n\nSat, 10 OctApply by 5 Oct\n\n10 days left to apply\n\n₹20,000\n\nvia Unstop\n\n### Game Jam - TantraFiesta 2026\n\nWhere\n:   Online\n\nTeam size\n:   1–4 per team\n\nSat, 24 OctApply by 5 Oct\n\n10 days left to apply\n\n₹15,000\n\nvia Unstop\n\n### Pixel Paranoia - 6 Hours UI/UX Hackathon\n\nWhere\n:   Mumbai\n\nTeam size\n:   2 per team\n\nSat, 10 OctApply by 5 Oct\n\n10 days left to apply\n\nvia Unstop\n\n### INDUX 5.0 - 2026 International 24-Hour AI Hackathon\n\nWhere\n:   Gwalior\n\nTeam size\n:   2–4 per team\n\nTue, 6 OctApply by 6 Oct\n\n11 days left to apply\n\n₹10,000\n\nvia Unstop\n\n### HackNext'26 Series 2.0\n\nWhere\n:   Coimbatore\n\nTeam size\n:   1–4 per team\n\nFri, 9 OctApply by 6 Oct\n\n11 days left to apply\n\nvia Unstop",
+    "date": "Upcoming",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Hackathon"
+    ],
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "tavily-aHR0cHM6Ly93d3cu",
+    "source": "tavily",
+    "url": "https://www.linkedin.com/pulse/usaii-global-free-ai-hackathon-2026-stage-students-anu-shreya-cvnjc",
+    "title": "USAII® Global Free AI Hackathon 2026: The Global Stage for Students",
+    "org": "linkedin.com",
+    "addedAt": "2026-12-11T21:46:34.177Z",
+    "isHackathon": true,
+    "description": "# USAII® Global Free AI Hackathon 2026: The Global Stage for Students\n## A Global Stage for Student Innovators\nParticipants can join individually or in teams of 2-5 members. The event is scheduled from June 14 to June 21 for college and graduate students, and from June 20 to 21 for high school students, in which they will be brainstorming, building, and presenting their innovative AI-powered solutions.\n\nFree Pre-register for priority updates and early access and start planning your journey to AI for excellence.\n\n### Solve Real Problems with Responsible AI\n\nThis virtual hackathon 2026 focuses on responsible and impactful innovation, which sets it apart from other competitions. Here, participants need to apply AI tools ethically and creatively to address real-world challenges from education and well-being to productivity and sustainability. [...] \n## Prizes, Recognition, and Future Opportunities\nAs the stakes in this competition are high, so are the rewards. With a total prize pool of $15,000 ($6000 for high school students and $9000 for college/graduate), students participating in USAII® AI Hackathon will compete for top honors in various categories such as:\n\n· Best design\n\n· Best technical implementation\n\n· Best pitch, and more.\n\nNot just cash prizes, winning teams will also receive an AI scholarship for the globally recognized AI courses and certifications from USAII® to boost their AI learning and career readiness. [...] \n## Benefits of Participating in USAII® Global AI Hackathon\nWhether you are completely new or have prior experience with hackathons, this free virtual hackathon 2026 by USAII® is designed to be inclusive.\n\nNo prior AI or hackathon experience is required, and it welcomes learners of all skill levels.\n\nHere are some benefits for participants:\n\n\\- Hands-on AI learning experience\n\n\\- Learn to collaborate and master teamwork\n\n\\- Sharpen critical thinking and problem-solving skills\n\n\\- Develop career-ready skills\n\n\\- Get exposure to real-world AI experience\n\nThis hackathon comes in a structured and adaptable schedule, so that students can balance their academics with this worldwide AI competition.",
+    "date": "Upcoming",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Hackathon"
+    ],
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "tavily-aHR0cHM6Ly93d3cu",
+    "source": "tavily",
+    "url": "https://www.linkedin.com/posts/10alytics_10alyticshackathon-globalhackathon2026-activity-7525179162496602113-3rbE",
+    "title": "#10alyticshackathon #globalhackathon2026 #techforgood #sdgs #dataanalytics #machinelearning #ai #uiux #softwaredevelopment #techcareers | 10Alytics",
+    "org": "linkedin.com",
+    "addedAt": "2026-12-11T21:46:34.177Z",
+    "isHackathon": true,
+    "description": "# 10Alytics’ Post\nView organization page for 10Alytics \n\n10Alytics\n\n31,981 followers\n* Report this post\nThe 10Alytics Global Hackathon 2026 is officially open for registration! Up to $7,000 is up for grabs, plus internships, scholarships, and tech access. Whether you're a Data Analyst, Data Scientist, Machine Learning Engineer, Software Developer, UI/UX or Product Designer, or just an AI enthusiast, this is your chance to build solutions for a sustainable future and get seen by the people who matter. Spots are filling up, so don't wait until the last minute. Click the link to register:  Tag a friend who needs to be in this! #10AlyticsHackathon #GlobalHackathon2026 #TechForGood #SDGs #DataAnalytics #MachineLearning #AI #UIUX #SoftwareDevelopment #TechCareers",
+    "date": "Upcoming",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Hackathon"
+    ],
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "tavily-aHR0cHM6Ly93d3cu",
+    "source": "tavily",
+    "url": "https://www.linkedin.com/pulse/usaii-announces-global-ai-hackathon-2026-now-open-anu-shreya-kn11c",
+    "title": "USAII® Announces Global AI Hackathon 2026 Registrations Are Now Officially Open",
+    "org": "linkedin.com",
+    "addedAt": "2026-12-11T21:46:34.177Z",
+    "isHackathon": true,
+    "description": "# USAII® Announces Global AI Hackathon 2026 Registrations Are Now Officially Open\nDallas, TX, April 28, 2026 – The United States Artificial Intelligence Institute (USAII®) has officially opened registrations for the USAII® Global AI Hackathon 2026, inviting students worldwide to now register directly on Devpost for one of the world’s most anticipated virtual student AI competitions. Following an overwhelming response to its global pre-registration campaign, USAII® has now moved into the next phase by opening full registrations, enabling students to officially secure their participation through Devpost. [...] Scheduled to take place from June 14–21, 2026, the fully virtual global hackathon is open to high school students (Grades 9–12) and full-time college students across undergraduate, graduate, and doctoral levels. Designed as a hands-on innovation experience, the USAII® Global AI Hackathon 2026 will bring together young minds from around the world to build practical, responsible, and impactful AI solutions for real-world challenges.\n\nWith registrations now fully open on Devpost, students can officially enter the competition through one of the world’s leading hackathon platforms used by developers, builders, and student innovators to launch and showcase breakthrough ideas. [...] The competition features a total prize pool of USD 15,000+, including USD 6,000 in prizes for the High School category and USD 9,000 in prizes for the College category, along with multiple special recognitions such as Best Design, Best Technical Solution, and Best Pitch. In addition to cash prizes, winning teams will also receive scholarships toward USAII®’s globally recognized AI certification programs, creating long-term academic and professional value beyond the competition itself. Following the competition, participants will receive recognition certificates, award announcements, and access to future USAII® learning pathways, showcases, and global initiatives.",
+    "date": "Upcoming",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Hackathon"
+    ],
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "tavily-aHR0cHM6Ly9mdXR1",
+    "source": "tavily",
+    "url": "https://futureai-global-hackthon.devpost.com/",
+    "title": "FutureAI Global Hackathon 2026: Join developers worldwide to build the next generation of AI innovations. - Devpost",
+    "org": "futureai-global-hackthon.devpost.com",
+    "addedAt": "2026-12-11T21:46:34.177Z",
+    "isHackathon": true,
+    "description": "✅ Networking with AI Professionals\n\n#### 🏆 Judges from Leading Companies\n\nGoogle • Apple • Amazon • AWS • Netflix • IBM • Deloitte • TikTok • Disney • Samsung • LinkedIn • Visa • Zoho • Cloudera • Motorola Solutions and more.\n\n#### 🔥 Hackathon Tracks\n\n🤖 AI Agents & Automation\n\n🎨 Generative AI\n\n🏥 Healthcare AI\n\n📚 Education AI\n\n⚡ Productivity AI\n\n🌱 Sustainability AI\n\n🌍 Open Innovation\n\n#### 🚀 What Participants Will Gain\n\n• Hands-on AI Development Experience\n\n• Global Recognition\n\n• Industry Exposure\n\n• Portfolio Enhancement\n\n• Collaboration Opportunities\n\n• Access to Emerging AI Technologies\n\n### Requirements\n\n#### 📌 What to Build\n\nBuild an original AI-powered project during the hackathon period.\n\nProjects may include:\n\n• AI Agents\n\n• Generative AI Applications\n\n• Web Applications",
+    "date": "Upcoming",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Hackathon"
+    ],
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "devpost-32335",
+    "title": "NeuroQuest - Exploring the Science of the Mind",
+    "org": "GlobalInnovationLeague",
+    "source": "devpost",
+    "url": "https://neuro-quest.devpost.com/",
+    "date": "Dec 05 - 26, 2026",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Databases",
+      "Design"
+    ],
+    "addedAt": "2026-12-11T21:46:15.348Z",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "devpost-32339",
+    "title": "Meltdown Hacks",
+    "org": "Markham Hackers",
+    "source": "devpost",
+    "url": "https://meltdown-hacks.devpost.com/",
+    "date": "Dec 10 - 16, 2026",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Beginner Friendly",
+      "Gaming",
+      "Open Ended"
+    ],
+    "addedAt": "2026-12-11T21:46:15.348Z",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "devpost-31641",
+    "title": "AGENTRA 2K26",
+    "org": "Innovation Hacks",
+    "source": "devpost",
+    "url": "https://agentra-2k26.devpost.com/",
+    "date": "Dec 04, 2026 - Feb 12, 2027",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Machine Learning/AI",
+      "Open Ended",
+      "Productivity"
+    ],
+    "addedAt": "2026-12-11T21:46:15.348Z",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "devpost-32318",
+    "title": "Hack4Service: AcessHack",
+    "org": "Hack4Service",
+    "source": "devpost",
+    "url": "https://hack4service-neurohack.devpost.com/",
+    "date": "Dec 07 - 18, 2026",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Design",
+      "Education",
+      "Health"
+    ],
+    "addedAt": "2026-12-11T21:46:15.348Z",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "devpost-32134",
+    "title": "Dev Winter of Creativity",
+    "org": "Hackspire AI",
+    "source": "devpost",
+    "url": "https://devwoc.devpost.com/",
+    "date": "Dec 02 - 12, 2026",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Enterprise",
+      "Low/No Code",
+      "Productivity"
+    ],
+    "addedAt": "2026-12-11T21:46:15.348Z",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "devpost-31893",
+    "title": "Twilio Voice AI Hackathon",
+    "org": "Twilio",
+    "source": "devpost",
+    "url": "https://twilio.devpost.com/",
+    "date": "Dec 01, 2026 - Jan 25, 2027",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Machine Learning/AI",
+      "Communication",
+      "Voice skills"
+    ],
+    "addedAt": "2026-12-11T21:46:15.348Z",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "devpost-31767",
+    "title": "Westlake_Chaparrals_Hack",
+    "org": "Westlake High School",
+    "source": "devpost",
+    "url": "https://chaparrals.devpost.com/",
+    "date": "Dec 05 - 12, 2026",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Beginner Friendly",
+      "Low/No Code",
+      "Open Ended"
+    ],
+    "addedAt": "2026-12-11T21:46:15.348Z",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "devpost-32282",
+    "title": "UrbanForge: Engineering Tomorrow's Cities",
+    "org": "GlobalInnovationLeague",
+    "source": "devpost",
+    "url": "https://urbanforge.devpost.com/",
+    "date": "Dec 01 - 28, 2026",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "AR/VR",
+      "Design",
+      "Education"
+    ],
+    "addedAt": "2026-12-11T21:46:15.348Z",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "devpost-32285",
+    "title": "AI for Humanity",
+    "org": "GlobalInnovationLeague",
+    "source": "devpost",
+    "url": "https://ai-for-humanity.devpost.com/",
+    "date": "Dec 05 - 27, 2026",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "AR/VR",
+      "Beginner Friendly",
+      "Design"
+    ],
+    "addedAt": "2026-12-11T21:46:15.348Z",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "devpost-32372",
+    "title": "Smart Infrastructure",
+    "org": "GlobalInnovationLeague",
+    "source": "devpost",
+    "url": "https://smart-infrastructure.devpost.com/",
+    "date": "Dec 10 - 26, 2026",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Beginner Friendly",
+      "Education",
+      "Low/No Code"
+    ],
+    "addedAt": "2026-12-11T21:46:14.935Z",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "devpost-32370",
+    "title": "Future Materials",
+    "org": "GlobalInnovationLeague",
+    "source": "devpost",
+    "url": "https://future-materials.devpost.com/",
+    "date": "Dec 10 - 26, 2026",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Beginner Friendly",
+      "Design",
+      "DevOps"
+    ],
+    "addedAt": "2026-12-11T21:46:14.935Z",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "devpost-32369",
+    "title": "Computational Science Challenge",
+    "org": "GlobalInnovationLeague",
+    "source": "devpost",
+    "url": "https://computational-science.devpost.com/",
+    "date": "Dec 10 - 26, 2026",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Beginner Friendly",
+      "Education",
+      "Low/No Code"
+    ],
+    "addedAt": "2026-12-11T21:46:14.935Z",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "devpost-32228",
+    "title": "ConstructEd 2026",
+    "org": "LeapOn",
+    "source": "devpost",
+    "url": "https://constructed-2026.devpost.com/",
+    "date": "Dec 08 - 29, 2026",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Education",
+      "Machine Learning/AI",
+      "Open Ended"
+    ],
+    "addedAt": "2026-12-11T21:46:14.935Z",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "devpost-32350",
+    "title": "CSAI RESEARCH | WINTER 26",
+    "org": "Cal Poly San Luis Obispo",
+    "source": "devpost",
+    "url": "https://csai-research-winter-26.devpost.com/",
+    "date": "Dec 08 - 31, 2026",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Machine Learning/AI"
+    ],
+    "addedAt": "2026-12-11T21:46:14.935Z",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": "devpost-32343",
+    "title": "AI in Finance: Investing & Financial Decisions",
+    "org": "Open Health AI Collective",
+    "source": "devpost",
+    "url": "https://ai-in-finance-investing.devpost.com/",
+    "date": "Dec 10, 2026 - Jan 10, 2027",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Beginner Friendly",
+      "Fintech",
+      "Machine Learning/AI"
+    ],
+    "addedAt": "2026-12-11T21:46:14.935Z",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "devpost-32334",
+    "title": "BioDiscovery: Exploring the Science of Life",
+    "org": "GlobalInnovationLeague",
+    "source": "devpost",
+    "url": "https://biodiscovery.devpost.com/",
+    "date": "Dec 05 - 26, 2026",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "Beginner Friendly",
+      "COVID-19",
+      "Education"
+    ],
+    "addedAt": "2026-12-11T21:46:14.935Z",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": "devpost-32337",
+    "title": "GenomeX: Decoding the Blueprint of Life",
+    "org": "GlobalInnovationLeague",
+    "source": "devpost",
+    "url": "https://genomex.devpost.com/",
+    "date": "Dec 05 - 26, 2026",
+    "mode": "Online",
+    "place": "Online",
+    "tags": [
+      "AR/VR",
+      "Beginner Friendly",
+      "Education"
+    ],
+    "addedAt": "2026-12-11T21:46:14.935Z",
+    "difficulty": "Beginner"
+  }
+]
